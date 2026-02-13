@@ -1,0 +1,32 @@
+[
+  {
+    "city": "petalborough",
+    "title": "Petal Rent-a-Car",
+    "kind": "rental_car"
+  },
+  {
+    "city": "petalborough",
+    "title": "Blossom Auto Rentals",
+    "kind": "rental_car"
+  },
+  {
+    "city": "rustburg",
+    "title": "Rust Belt Car Hire",
+    "kind": "rental_car"
+  },
+  {
+    "city": "rustburg",
+    "title": "Iron Wheels Rentals",
+    "kind": "rental_car"
+  },
+  {
+    "city": "shaleport",
+    "title": "Shale Shore Car Rental",
+    "kind": "rental_car"
+  },
+  {
+    "city": "shaleport",
+    "title": "Harbor Drive Vehicles",
+    "kind": "rental_car"
+  }
+]

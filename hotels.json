@@ -1,0 +1,42 @@
+[
+  {
+    "city": "petalborough",
+    "title": "The Flowering Garden Hotel",
+    "kind": "hotel"
+  },
+  {
+    "city": "petalborough",
+    "title": "Petal Plaza Inn",
+    "kind": "hotel"
+  },
+  {
+    "city": "petalborough",
+    "title": "Botanical Suites",
+    "kind": "hotel"
+  },
+  {
+    "city": "rustburg",
+    "title": "The Rusty Anchor Hotel",
+    "kind": "hotel"
+  },
+  {
+    "city": "rustburg",
+    "title": "Industrial Heritage Inn",
+    "kind": "hotel"
+  },
+  {
+    "city": "shaleport",
+    "title": "Shale Cliffs Resort",
+    "kind": "hotel"
+  },
+  {
+    "city": "shaleport",
+    "title": "Portside Grand Hotel",
+    "kind": "hotel"
+  },
+  {
+    "city": "shaleport",
+    "title": "The Maritime Lodge",
+    "kind": "hotel"
+  }
+]
