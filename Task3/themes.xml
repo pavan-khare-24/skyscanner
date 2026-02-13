@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Flightscry" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">#0770E3</item>
+        <item name="colorPrimaryVariant">#05203C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        
+        <item name="colorSecondary">#FF9400</item>
+        <item name="colorSecondaryVariant">#E55D00</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        
+        <item name="android:statusBarColor">#F1F2F8</item>
+        <item name="android:windowLightStatusBar">true</item>
+        
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#161616</item>
+        
+        <item name="android:textColorPrimary">#05203C</item>
+        <item name="android:textColorSecondary">#68697F</item>
+    </style>
+
+    <style name="Theme.Flightscry" parent="Base.Theme.Flightscry" />
+</resources>
